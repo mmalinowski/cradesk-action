@@ -1,6 +1,9 @@
 # CRA readiness report - GitHub Action
 
-Turns a CycloneDX or SPDX software bill of materials (SBOM) into a **Cyber Resilience Act (CRA)
+CRA Desk (cradesk.eu) shows which shipped versions a new CVE affects and walks small EU
+software vendors through the Cyber Resilience Act steps that follow.
+
+This action turns a CycloneDX or SPDX software bill of materials (SBOM) into a **Cyber Resilience Act (CRA)
 readiness report** in your job summary: what your SBOM does and does not tell you, which CRA
 class your product falls into, and what the 11 September 2026 reporting obligation requires you
 to have in place.

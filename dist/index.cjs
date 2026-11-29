@@ -28530,7 +28530,7 @@ function firstIssuePath(error62) {
 var import_promises = require("node:fs/promises");
 
 // src/version.ts
-var ACTION_VERSION = "1.4.2";
+var ACTION_VERSION = "1.5.0";
 
 // src/pr-comment.ts
 var MARKER = "<!-- cradesk-action -->";
